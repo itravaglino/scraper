@@ -1,2038 +1,2047 @@
 {
   "clusters": {
+    "c693393e5a999918": {
+      "first_seen": "2026-12-23",
+      "seen_runs": 1,
+      "peak_count": 1,
+      "title": "Buena noticia · Batería · Fitbit Air · 14 top tech deals in the Amazon Christmas sale — Kindles, headphones,…",
+      "category": "bateria",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
     "6c1d708e0ceb2ad3": {
       "first_seen": "2026-12-15",
-      "seen_runs": 9,
+      "seen_runs": 10,
       "peak_count": 3,
       "title": "Batería · Charge 6 · Charge 6 Battery Draining in 2 Days After 8 ...",
       "category": "bateria",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "9885a1e970d53d3e": {
-      "first_seen": "2026-12-17",
-      "seen_runs": 6,
-      "peak_count": 1,
-      "title": "Batería · Charge 6 · Fitbit Charge 6 battery drain",
-      "category": "bateria",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "8a185548aed096f1": {
       "first_seen": "2026-12-22",
-      "seen_runs": 1,
+      "seen_runs": 2,
       "peak_count": 1,
       "title": "Revisar · Batería · Sense 2 · Battery death",
       "category": "bateria",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "4aa141ef0cbc7b0a": {
       "first_seen": "2026-12-15",
-      "seen_runs": 9,
+      "seen_runs": 10,
       "peak_count": 2,
       "title": "Revisar · Batería · Sense 2 · Battery life display on Sense 2",
       "category": "bateria",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "2d2a72a7457ee465": {
       "first_seen": "2026-12-18",
-      "seen_runs": 5,
+      "seen_runs": 6,
       "peak_count": 1,
       "title": "Revisar · Batería · Sense 2 · I would like to replace old sense 2 with a new ...",
       "category": "bateria",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "ee4f35a3afe63fe5": {
       "first_seen": "2026-12-13",
-      "seen_runs": 10,
+      "seen_runs": 11,
       "peak_count": 2,
       "title": "Batería · Sin modelo · Battery draining in under 24 hours since Google ...",
       "category": "bateria",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "25d77d894ca07558": {
       "first_seen": "2026-10-28",
-      "seen_runs": 55,
+      "seen_runs": 56,
       "peak_count": 4,
       "title": "Batería · Sin modelo · How to find out what is eating up my battery life ...",
       "category": "bateria",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "9d2681ccc4488ca3": {
       "first_seen": "2026-12-22",
-      "seen_runs": 1,
-      "peak_count": 1,
+      "seen_runs": 2,
+      "peak_count": 2,
       "title": "Batería · Sin modelo · When is google going to fix the battery drain issue caused by the goo…",
       "category": "bateria",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
+    },
+    "06440c9227e4d1ba": {
+      "first_seen": "2026-12-23",
+      "seen_runs": 1,
+      "peak_count": 1,
+      "title": "Batería · Sin modelo · An sich okay, lässt noch zu wünschen übrig. Google-Konto-Zwang nervt",
+      "category": "bateria",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
     },
     "dee81fdd966715ed": {
       "first_seen": "2026-12-19",
-      "seen_runs": 4,
+      "seen_runs": 5,
       "peak_count": 1,
       "title": "Batería · Versa 4 · Versa 4 since Google merger doesn't work ...",
       "category": "bateria",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "fc082369c61301a7": {
       "first_seen": "2026-12-20",
-      "seen_runs": 3,
+      "seen_runs": 4,
       "peak_count": 1,
       "title": "Batería · Charge 5 · App upgrade from fitbit to google app appears to ...",
       "category": "bateria",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "73d21af4cde33796": {
       "first_seen": "2026-12-12",
-      "seen_runs": 11,
+      "seen_runs": 12,
       "peak_count": 2,
       "title": "Batería · Charge 5 · Fitbit Charge 5 battery draining in minutes",
       "category": "bateria",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "335f3f7800c7c202": {
       "first_seen": "2026-12-19",
-      "seen_runs": 4,
+      "seen_runs": 5,
       "peak_count": 1,
       "title": "Batería · Charge 5 · Charge 5 battery drain over around 12 hours",
       "category": "bateria",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "9481d91c3f12b9ce": {
       "first_seen": "2026-11-22",
-      "seen_runs": 30,
+      "seen_runs": 31,
       "peak_count": 2,
       "title": "Revisar · Batería · Charge 5 · Battery % in app and Charge 5 are deviating",
       "category": "bateria",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "e704725645c3890f": {
       "first_seen": "2026-12-15",
-      "seen_runs": 9,
+      "seen_runs": 10,
       "peak_count": 1,
       "title": "Revisar · Batería · Charge 6 · Charge 6 will not charge even after trying all the ...",
       "category": "bateria",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
-    "01495745d863cb0b": {
-      "first_seen": "2026-12-21",
-      "seen_runs": 2,
-      "peak_count": 1,
-      "title": "Revisar · Batería · Charge 6 · My less than 1 year old charge 6 can't hold a ...",
+    "fc467c0c350c183a": {
+      "first_seen": "2026-12-23",
+      "seen_runs": 1,
+      "peak_count": 2,
+      "title": "Revisar · Batería · Charge 6 · Charge 6 not holding charge",
       "category": "bateria",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
-    "d809ff5ac1476cc3": {
-      "first_seen": "2026-12-21",
-      "seen_runs": 2,
-      "peak_count": 2,
+    "788a36ccad8e1f46": {
+      "first_seen": "2026-12-23",
+      "seen_runs": 1,
+      "peak_count": 1,
       "title": "Revisar · Batería · Charge 6 · My charge 6 screeches sudden green and blank ! Is the battery okay?",
       "category": "bateria",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "a921e26642aadff0": {
       "first_seen": "2026-10-27",
-      "seen_runs": 56,
+      "seen_runs": 57,
       "peak_count": 1,
       "title": "Batería · Sense 2 · Sense 2 battery fluctuating up and down rapidly",
       "category": "bateria",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "e6457f4f906479a8": {
       "first_seen": "2026-12-15",
-      "seen_runs": 9,
+      "seen_runs": 10,
       "peak_count": 1,
       "title": "Batería · Sense · Fitbit Sense battery no longer accepts recharge ...",
       "category": "bateria",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "d480df7e78818041": {
       "first_seen": "2026-12-18",
-      "seen_runs": 5,
+      "seen_runs": 6,
       "peak_count": 4,
       "title": "Sincronización · Sin modelo · Watch won't sync",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
+    },
+    "4a9b413b4a656e07": {
+      "first_seen": "2026-12-23",
+      "seen_runs": 1,
+      "peak_count": 1,
+      "title": "Sincronización · Sin modelo · Versa won't pair or sync with phone",
+      "category": "sincronizacion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
     },
     "77844c7229503488": {
       "first_seen": "2026-12-11",
-      "seen_runs": 13,
+      "seen_runs": 14,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · since the new update 5.07 the app no longer ...",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "2695504612e61f46": {
       "first_seen": "2026-12-21",
-      "seen_runs": 2,
+      "seen_runs": 3,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · Legacy Fitbit Web API returning HTTP 500 ...",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "5b0590c8c3350755": {
       "first_seen": "2026-12-08",
-      "seen_runs": 15,
+      "seen_runs": 16,
       "peak_count": 4,
       "title": "Sincronización · Sin modelo · Here's What You Can Do When Your Fitbit Won't Sync",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "95e121ba78033305": {
       "first_seen": "2026-12-03",
-      "seen_runs": 20,
+      "seen_runs": 21,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · ‘Ridiculous that a multi-trillion-dollar company can’t fix an issue’:…",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "3cbede8df5895538": {
       "first_seen": "2026-11-13",
-      "seen_runs": 39,
+      "seen_runs": 40,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · ‘It’s a joke’ — Fitbit users are beyond annoyed with Google Health’s…",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "3b1ab61444f322a4": {
       "first_seen": "2026-12-16",
-      "seen_runs": 7,
+      "seen_runs": 8,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · Fitbit Not Syncing? How to Fix Connection Problems on Any Phone",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "20f10cde84d3e2fe": {
       "first_seen": "2026-12-18",
-      "seen_runs": 5,
+      "seen_runs": 6,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · Google investiga un fallo que oculta métricas de Fitbit en Google Health",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "7e9ef9e67aede447": {
       "first_seen": "2026-11-30",
-      "seen_runs": 22,
+      "seen_runs": 23,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · Google bevestigt bug waardoor Google Health-gegevens verdwijnen",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "22438d8c66b1dd38": {
       "first_seen": "2026-10-12",
-      "seen_runs": 78,
+      "seen_runs": 79,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · ‘None of the features I liked from Fitbit’s app are left’: Google is…",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "2870a61d13377fa7": {
       "first_seen": "2026-12-22",
-      "seen_runs": 1,
+      "seen_runs": 2,
       "peak_count": 3,
       "title": "Sincronización · Sin modelo · Fix syncing issues with Google Health",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "ea8d1ec59ae041de": {
       "first_seen": "2026-12-21",
-      "seen_runs": 2,
+      "seen_runs": 3,
       "peak_count": 2,
       "title": "Sincronización · Sin modelo · data not sync or record after 11 o'clock on health app",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "8785c41635ae8938": {
       "first_seen": "2026-12-07",
-      "seen_runs": 16,
+      "seen_runs": 17,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · Persistent Step Count Syncing Issue Between Fitbit, Google Health and…",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "8ea8db09f210ec70": {
       "first_seen": "2026-12-05",
-      "seen_runs": 18,
+      "seen_runs": 19,
       "peak_count": 2,
       "title": "Sincronización · Sin modelo · Google Health App wont Sync with Step Up Partner App",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "a03f2c37c9fe651f": {
       "first_seen": "2026-12-08",
-      "seen_runs": 15,
+      "seen_runs": 16,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · Google Health won't let users manually add rests between workout sets…",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "28df883ea8369ba6": {
       "first_seen": "2026-12-20",
-      "seen_runs": 3,
+      "seen_runs": 4,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · 'Google Health Coach onboarding incorporates explicit consent': I ask…",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "3d5d177e08187b45": {
       "first_seen": "2026-12-04",
-      "seen_runs": 19,
+      "seen_runs": 20,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · Lost All Credibility",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "61252831fb8f3580": {
       "first_seen": "2026-12-03",
-      "seen_runs": 20,
+      "seen_runs": 21,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · Missing My Sleep Animal, the Bear",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "d172da7e18f16c7c": {
       "first_seen": "2026-12-03",
-      "seen_runs": 20,
+      "seen_runs": 21,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · Google arruinaste la mejor app y dispositivo",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "da870e4d1fdc0609": {
-      "first_seen": "2026-12-22",
-      "seen_runs": 1,
-      "peak_count": 1,
-      "title": "Sincronización · Sin modelo · Fehleranfällige App / schlechte UX",
-      "category": "sincronizacion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "ff2a73017bece355": {
       "first_seen": "2026-12-03",
-      "seen_runs": 20,
+      "seen_runs": 21,
       "peak_count": 1,
       "title": "Sincronización · Sin modelo · Ruined the experience",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
-    "955f24403624da69": {
-      "first_seen": "2026-12-18",
-      "seen_runs": 5,
-      "peak_count": 1,
-      "title": "Sincronización · Versa 4 · New Versa 4 won't sync",
-      "category": "sincronizacion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "32b32b338e10fdf5": {
-      "first_seen": "2026-12-11",
-      "seen_runs": 13,
-      "peak_count": 1,
-      "title": "Opinión · Sense 2 · Fitbit data vanished?",
-      "category": "opinion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "866bf4f1256e1f82": {
-      "first_seen": "2026-12-06",
-      "seen_runs": 17,
-      "peak_count": 1,
-      "title": "Opinión · Sin modelo · Stuck at fitbit migration",
-      "category": "opinion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "8431772deeb07bf6": {
-      "first_seen": "2026-12-13",
-      "seen_runs": 10,
-      "peak_count": 1,
-      "title": "Opinión · Sin modelo · Infinite migration login loop in Health app after ...",
-      "category": "opinion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "a79628fcac14566d": {
-      "first_seen": "2026-12-17",
-      "seen_runs": 6,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Sin modelo · i am trying to up date my fitbit to a google ...",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "11f4ad7342de826e": {
-      "first_seen": "2026-12-12",
-      "seen_runs": 12,
-      "peak_count": 2,
-      "title": "Sincronización · Charge 6 · Syncing issue with Charge 6",
-      "category": "sincronizacion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "2fa01125126bfb05": {
-      "first_seen": "2026-12-08",
-      "seen_runs": 15,
-      "peak_count": 1,
-      "title": "Sincronización · Charge 6 · number of steps on Iphone and charge 6 not the ...",
-      "category": "sincronizacion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "b1ee1f0b7970da4b": {
-      "first_seen": "2026-12-15",
-      "seen_runs": 9,
-      "peak_count": 1,
-      "title": "Sincronización · Charge 6 · Fitbit Charge 6 Won't Sync Data? 9 Ways to Fix It",
-      "category": "sincronizacion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "1b531db59ee713df": {
-      "first_seen": "2026-12-05",
-      "seen_runs": 18,
-      "peak_count": 1,
-      "title": "Sincronización · Charge 6 · My Fitbit Charge 6 is getting worse and worse since the switch to Goo…",
-      "category": "sincronizacion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "69120523b630355d": {
-      "first_seen": "2026-12-21",
-      "seen_runs": 2,
-      "peak_count": 1,
-      "title": "Buena noticia · Sincronización · Fitbit Air · Fitbit Air consistently fails to connect/sync",
-      "category": "sincronizacion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "c84961ab94d5a24b": {
-      "first_seen": "2026-11-27",
-      "seen_runs": 25,
-      "peak_count": 3,
-      "title": "Buena noticia · Sincronización · Fitbit Air · Google Health update fixes my biggest Fitbit Air complaint with ‘in-p…",
-      "category": "sincronizacion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "1842f36915e0b786": {
-      "first_seen": "2026-11-02",
-      "seen_runs": 50,
-      "peak_count": 2,
-      "title": "Buena noticia · Sincronización · Fitbit Air · Google Health 5.11 rolling out with Fitbit Air Health Guardian, impro…",
-      "category": "sincronizacion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "95755f36a91bc4ea": {
-      "first_seen": "2026-10-29",
-      "seen_runs": 54,
-      "peak_count": 1,
-      "title": "Buena noticia · Sincronización · Fitbit Air · The Discovery Product Launch event on 1 Oct",
-      "category": "sincronizacion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "08804276219185a5": {
-      "first_seen": "2026-10-23",
-      "seen_runs": 60,
-      "peak_count": 2,
-      "title": "Revisar · Pantalla · Inspire 3 · Inspire 3 screen",
-      "category": "pantalla",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "9a7282c5a30e5ef7": {
-      "first_seen": "2026-12-21",
-      "seen_runs": 2,
-      "peak_count": 1,
-      "title": "Software / app · Inspire 3 · Ongoing synchronization and missing data issues",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "215078888014cfc8": {
-      "first_seen": "2026-12-19",
-      "seen_runs": 4,
-      "peak_count": 1,
-      "title": "Calidad / hardware · Inspire 3 · Inspire 3 not working after swim",
-      "category": "calidad",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "3315fa29f8fbb21d": {
-      "first_seen": "2026-12-15",
-      "seen_runs": 9,
-      "peak_count": 1,
-      "title": "Opinión · Inspire 3 · My inspire 3 won't find my iPhone 16",
-      "category": "opinion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "dfe67277d65d033d": {
-      "first_seen": "2026-12-17",
-      "seen_runs": 6,
-      "peak_count": 1,
-      "title": "Buena noticia · Ritmo cardíaco · Fitbit Air · New workout and accuracy updates for Fitbit Air",
-      "category": "ritmo_cardiaco",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "9a6c03a9e7b3fdcd": {
-      "first_seen": "2026-12-15",
-      "seen_runs": 9,
-      "peak_count": 1,
-      "title": "Sincronización · Fitbit Air · Fitbit air isn't autotracking workouts.",
-      "category": "sincronizacion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "9fe8d5a469c5844f": {
-      "first_seen": "2026-11-16",
-      "seen_runs": 36,
-      "peak_count": 1,
-      "title": "Sincronización · Fitbit Air · Google Fitbit Air syncing issues leave some iPhone users unable to ac…",
-      "category": "sincronizacion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "4b6bb2eb1246098d": {
-      "first_seen": "2026-12-21",
-      "seen_runs": 2,
-      "peak_count": 4,
-      "title": "Sincronización · Fitbit Air · Fitbit Air not syncing – Error 503",
-      "category": "sincronizacion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "82513d72c92d0bd1": {
-      "first_seen": "2026-12-16",
-      "seen_runs": 8,
-      "peak_count": 1,
-      "title": "Sincronización · Fitbit Air · issue between my Google Fitbit Air",
-      "category": "sincronizacion",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "67c97b258e8ed7b1": {
-      "first_seen": "2026-12-13",
-      "seen_runs": 10,
-      "peak_count": 3,
-      "title": "Elogio · Fitbit Air · Fitbit Air's latest update fixes its most frustrating issue, but some…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "0cfaa08a7bbe3bc3": {
-      "first_seen": "2026-11-24",
-      "seen_runs": 28,
-      "peak_count": 1,
-      "title": "Elogio · Fitbit Air · Google finally fixed the one thing that drove Fitbit Air users crazy",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "3faa1e217095139d": {
-      "first_seen": "2026-12-17",
-      "seen_runs": 6,
-      "peak_count": 1,
-      "title": "Elogio · Fitbit Air · The Fitbit Air made me fall in love with screenless wearables in 2026",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "46b75c840a3f4214": {
-      "first_seen": "2026-12-18",
-      "seen_runs": 5,
-      "peak_count": 1,
-      "title": "Elogio · Fitbit Air · La actualización de Google Fitbit Air añade 12 nuevos modos de ejerci…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "c1c6ecead77155c5": {
-      "first_seen": "2026-12-05",
-      "seen_runs": 18,
-      "peak_count": 1,
-      "title": "Elogio · Fitbit Air · Google corrige l’oubli qui frustrait les possesseurs du Fitbit Air de…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "b596c03eeeaaca0f": {
-      "first_seen": "2026-12-12",
-      "seen_runs": 11,
-      "peak_count": 1,
-      "title": "Elogio · Fitbit Air · L’ultimo aggiornamento di Fitbit Air risolve il problema più frustran…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "e9916b191509f6da": {
-      "first_seen": "2026-12-20",
-      "seen_runs": 3,
-      "peak_count": 1,
-      "title": "Elogio · Fitbit Air · Your Fitbit Air is about to get much smarter thanks to Google’s next…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "dfa2bd33bb65c06e": {
-      "first_seen": "2026-12-20",
-      "seen_runs": 3,
-      "peak_count": 2,
-      "title": "Elogio · Fitbit Air · Amazon just dropped Google’s Fitbit Air to its lowest price yet – and…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "bcd22ef1e797487c": {
-      "first_seen": "2026-10-13",
-      "seen_runs": 71,
-      "peak_count": 1,
-      "title": "Elogio · Fitbit Air · Google just fixed my biggest design complaint about the Fitbit Air —…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "6a17f299574299ac": {
-      "first_seen": "2026-11-27",
-      "seen_runs": 25,
-      "peak_count": 1,
-      "title": "Elogio · Fitbit Air · I love the Pixel Watch 5, but the Health Guardian update has made the…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "08c62899fafb4eea": {
-      "first_seen": "2026-12-19",
-      "seen_runs": 4,
-      "peak_count": 1,
-      "title": "Elogio · Fitbit Air · Fitbit Air update (2): Again, a full day of wearing both my Apple Wat…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "322a2e317361373e": {
-      "first_seen": "2026-12-22",
+    "215a41c41c2ce32c": {
+      "first_seen": "2026-12-23",
       "seen_runs": 1,
-      "peak_count": 1,
-      "title": "Elogio · Fitbit Air · GOOGLE FITBIT AIR no MENOR PREÇO: Agora VALE a PENA?",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "7ead00bd633b0220": {
-      "first_seen": "2026-12-13",
-      "seen_runs": 10,
-      "peak_count": 1,
-      "title": "Elogio · Fitbit Air · Fitbit Air: Mi experiencia de 3 meses, ¿vale la pena?",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "917debdbe1be72b8": {
-      "first_seen": "2026-12-21",
-      "seen_runs": 2,
-      "peak_count": 1,
-      "title": "Elogio · Fitbit Air · 🔥 ¡Google acaba de hacer una gran mejora para los usuarios del Fitbit…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "40e0b116c898a2e0": {
-      "first_seen": "2026-11-27",
-      "seen_runs": 25,
-      "peak_count": 4,
-      "title": "Batería · Fitbit Air · Fitbit Air's Battery Draining Fast? Check These Settings",
-      "category": "bateria",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "45673f477965df52": {
-      "first_seen": "2026-12-11",
-      "seen_runs": 13,
       "peak_count": 2,
-      "title": "Batería · Fitbit Air · Fitbit Air battery draining within 5 days",
-      "category": "bateria",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "c198ef419339aa8b": {
-      "first_seen": "2026-12-22",
-      "seen_runs": 1,
-      "peak_count": 3,
-      "title": "Software / app · Sin modelo · 4 Common Issues With Fitbit Devices",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "e8a5b8c4ec8b1b2e": {
-      "first_seen": "2026-10-28",
-      "seen_runs": 55,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · I thought I'd love the $180 Fitbit Edge. 7 days later, I'm just disap…",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "88edf96d4db2c0a5": {
-      "first_seen": "2026-11-22",
-      "seen_runs": 30,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · I was having issues with Fitbit’s auto workout detection — until I ch…",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "02c2fa79f0b83ed7": {
-      "first_seen": "2026-10-12",
-      "seen_runs": 78,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · The classic Fitbit app is finally dead",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "a739ecaceb4466d5": {
-      "first_seen": "2026-10-12",
-      "seen_runs": 78,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · Google has closed the retired Fitbit app workaround.",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "8c24e0d258fed6fa": {
-      "first_seen": "2026-12-11",
-      "seen_runs": 13,
-      "peak_count": 2,
-      "title": "Software / app · Sin modelo · The original Fitbit app is finally disappearing for its remaining users",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "c5b135511664919d": {
-      "first_seen": "2026-12-21",
-      "seen_runs": 2,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · Fitbit down? Current problems and outages",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "337f85a52f6614ce": {
-      "first_seen": "2026-12-19",
-      "seen_runs": 4,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · My Fitbit's suddenly stopped working a week before Christmas",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "3179caf190f5b988": {
-      "first_seen": "2026-12-12",
-      "seen_runs": 12,
-      "peak_count": 2,
-      "title": "Software / app · Sin modelo · Fitbit Edge : How to Fix If Not Working",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "8bc228621d970f04": {
-      "first_seen": "2026-12-04",
-      "seen_runs": 19,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · Fitbit Edge 2 semana después: ¿han corregido el problema?",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "28ceac3bd7b1dfbb": {
-      "first_seen": "2026-10-15",
-      "seen_runs": 69,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · ⌚ Google presentó la Fitbit Edge, una pulsera inteligente con GPS y b…",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "3199b83f9e1e642f": {
-      "first_seen": "2026-12-09",
-      "seen_runs": 14,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · Oh my goodness! .  Remains inferior!",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "d57419f2d6f49f1b": {
-      "first_seen": "2026-12-03",
-      "seen_runs": 20,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · Keeps getting worse",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "0499bdd811190db3": {
-      "first_seen": "2026-12-03",
-      "seen_runs": 20,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · Passata da 5 stelle a 0 in qualche mese",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "e9de504813ea7936": {
-      "first_seen": "2026-12-15",
-      "seen_runs": 9,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · Dit is niks",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "99383630dac90796": {
-      "first_seen": "2026-12-19",
-      "seen_runs": 4,
-      "peak_count": 1,
-      "title": "Software / app · Sin modelo · 17 year Fitbit user, now researching a new option",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "ca478b56628dd319": {
-      "first_seen": "2026-10-15",
-      "seen_runs": 69,
-      "peak_count": 2,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge Vs Fitbit Air: The Differences Beyond A Screen",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "d8d07c9a594e1ff0": {
-      "first_seen": "2026-10-28",
-      "seen_runs": 55,
-      "peak_count": 2,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge vs Fitbit Air: Which health features do you actually get?",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "f1674119efd5d88a": {
-      "first_seen": "2026-11-17",
-      "seen_runs": 35,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · I tested the Garmin Cirqa and Fitbit Air over 9,000 steps",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "2716c23f1aa897ec": {
-      "first_seen": "2026-12-11",
-      "seen_runs": 13,
-      "peak_count": 2,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "2d11a398628c8d09": {
-      "first_seen": "2026-11-02",
-      "seen_runs": 50,
-      "peak_count": 2,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge vs Fitbit Air: I gave both these Google trackers 5 stars,…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "ec6631ab5d83b5d3": {
-      "first_seen": "2026-12-16",
-      "seen_runs": 7,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review: A Fitness Tracker That Does Less, But Gets…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "6ffb7d04886252e7": {
-      "first_seen": "2026-12-16",
-      "seen_runs": 7,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review: All about fitness, minus the distractions",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "87bb5f09d0d0872c": {
-      "first_seen": "2026-12-08",
-      "seen_runs": 15,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Air long-term review: We missed the screen less than we thought",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "e79e05ee9d899963": {
-      "first_seen": "2026-12-15",
-      "seen_runs": 9,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review: 5 Things I Like And 4 Things I Don't",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "5847b9a73bc715b7": {
-      "first_seen": "2026-11-30",
-      "seen_runs": 22,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Air review: No screen, notifications or mandatory subscription…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "24990c458e64ed78": {
-      "first_seen": "2026-12-16",
-      "seen_runs": 7,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air review: 4 reasons to buy, 1 to skip",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "52396cf580cd5fd9": {
-      "first_seen": "2026-11-30",
-      "seen_runs": 22,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Air Review: Screenless companion for easy health monitoring",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "a61d76cc850e2d08": {
-      "first_seen": "2026-12-16",
-      "seen_runs": 7,
-      "peak_count": 2,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review: Distraction-free health tracking, week-long…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "5d404cbe51b69093": {
-      "first_seen": "2026-11-30",
-      "seen_runs": 22,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air review: Serious health tracking without any distrac…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "a712d28143a098bb": {
-      "first_seen": "2026-12-03",
-      "seen_runs": 20,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air review: The fitness tracker that won me back with i…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "5f84d96961d36791": {
-      "first_seen": "2026-12-04",
-      "seen_runs": 19,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge vs Fitbit Air: comparamos os dois novos wearables do Google",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "5ef2dfb5dddd804f": {
-      "first_seen": "2026-12-11",
-      "seen_runs": 13,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge vs Fitbit Air : quelles différences entre les deux bracel…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "d1d7b59a55044b58": {
-      "first_seen": "2026-10-19",
-      "seen_runs": 65,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air im Test: 100-Euro-Tracker ohne Abo-Zwang",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "d38018a9c524fa9c": {
-      "first_seen": "2026-12-05",
-      "seen_runs": 18,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge vs. Fitbit Air: Google hat jetzt zwei günstige Wearables…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "72a5fa73d6d8b153": {
-      "first_seen": "2026-12-22",
-      "seen_runs": 1,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air im Test: Minimalistisch, leicht und überraschend pr…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "9bfa0796ab61a7ad": {
-      "first_seen": "2026-11-17",
-      "seen_runs": 35,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Edge review: deze 3 problemen maken de goedkopere Fitbi…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "ed3446c7cfde0da6": {
-      "first_seen": "2026-12-05",
-      "seen_runs": 18,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · 【どっちが正解？】Google Fitbit Air vs Edge｜1万円の差を両方使って比較",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "82495ef553491b3b": {
-      "first_seen": "2026-12-21",
-      "seen_runs": 2,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air vs Noise REP: Price, battery, health tracking and m…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "0aa9256e2e9f2756": {
-      "first_seen": "2026-12-22",
-      "seen_runs": 1,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Edge vs Fitbit Air: With or without a screen?",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "80de24ea76618479": {
-      "first_seen": "2026-11-13",
-      "seen_runs": 39,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · I Tested Google’s Fitbit Air for Weeks—and It’s the Rare Fitness Trac…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "d5b769f0bf2de98f": {
-      "first_seen": "2026-10-13",
-      "seen_runs": 71,
-      "peak_count": 2,
-      "title": "Revisar · Opinión · Fitbit Air · Google’s Fitbit Edge ⌚ 📱 1.34\" AMOLED screen 📍 Built-in GPS ❤️ ECG, S…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "0cc7757784b40fbd": {
-      "first_seen": "2026-12-05",
-      "seen_runs": 18,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · dbrand’s Fitbit Air Pulse Band Review: Workout Buddy That’s Only $35",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "8032cf951e1d1862": {
-      "first_seen": "2026-12-20",
-      "seen_runs": 3,
-      "peak_count": 3,
-      "title": "Revisar · Opinión · Fitbit Air · Lo tengo CLARO! 💥️ Google FitBit Edge vs Google FitBit Air COMPARATIV…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "9c40c085dac978b5": {
-      "first_seen": "2026-12-03",
-      "seen_runs": 20,
-      "peak_count": 2,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Air vs Garmin Cirqa: Don't Buy One Until You Watch This!",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "83e04b4c31e40389": {
-      "first_seen": "2026-12-04",
-      "seen_runs": 19,
-      "peak_count": 4,
-      "title": "Revisar · Opinión · Fitbit Air · Comparativo: GOOGLE FITBIT AIR vs GOOGLE FITBIT EDGE",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "3c7dc1b9707a83b3": {
-      "first_seen": "2026-11-14",
-      "seen_runs": 38,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Xiaomi Band 11 vs Fitbit Air: qual você realmente precisa?",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "13aadb731c4f47d2": {
-      "first_seen": "2026-12-13",
-      "seen_runs": 10,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review – 5 Monate OHNE Display! Die beste Entscheid…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "96334e72d5878187": {
-      "first_seen": "2026-12-03",
-      "seen_runs": 20,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air vs Garmin Cirqa: Ein Datenvergleich nach 1 Monat. S…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "114dbb8017e194b8": {
-      "first_seen": "2026-12-22",
-      "seen_runs": 1,
-      "peak_count": 4,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "25356db07327fc64": {
-      "first_seen": "2026-12-22",
-      "seen_runs": 1,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "eebc4c2bfb3213c4": {
-      "first_seen": "2026-11-28",
-      "seen_runs": 24,
-      "peak_count": 2,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Air vs Hume Band 2.0: Only One Is Worth Buying",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "5a07353b4638c52f": {
-      "first_seen": "2026-12-21",
-      "seen_runs": 2,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Stephen Curry Special Edition Unboxing, Setup & Review",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "20460ac12db118b6": {
-      "first_seen": "2026-12-18",
-      "seen_runs": 5,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Stop Buying Smartwatches! 🚫 Fitbit Air (Obsidian) Full Review & AI Co…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "67d941218b35e4cf": {
-      "first_seen": "2026-12-13",
-      "seen_runs": 10,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Yo pensaba que no hacía falta cambiarle la banda al Google Fitbit Air…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "2464b11ec1a5af11": {
-      "first_seen": "2026-12-21",
-      "seen_runs": 2,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Fitbit Air unboxing: cómo es y qué incluye",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "214e08e6b79006b9": {
-      "first_seen": "2026-12-12",
-      "seen_runs": 11,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Unboxing de la Banda metálica para Google Fitbit air @fitbitlatam @go…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "c8c9b0456d8967a7": {
-      "first_seen": "2026-11-18",
-      "seen_runs": 34,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · Pensé que la banda que trae el Google Fitbit Air era suficiente, pero…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "377a4c5b44868ce3": {
-      "first_seen": "2026-12-19",
-      "seen_runs": 4,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Fitbit Air · GOOGLE FITBIT EDGE vs GOOGLE FITBIT AIR! 🔥 #google",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "d9085888e9a36abb": {
-      "first_seen": "2026-11-21",
-      "seen_runs": 31,
-      "peak_count": 2,
-      "title": "Pantalla · Sin modelo · You Can Still Use Your Old Fitbit With A Broken Screen — Here's How",
-      "category": "pantalla",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "8007b8a5e8245f6c": {
-      "first_seen": "2026-12-05",
-      "seen_runs": 18,
-      "peak_count": 1,
-      "title": "Pantalla · Sin modelo · My Fitbit dge won't display the temperature in Fahrenheit",
-      "category": "pantalla",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "1d57945c1d81d0b7": {
-      "first_seen": "2026-12-09",
-      "seen_runs": 14,
-      "peak_count": 1,
-      "title": "Pantalla · Sin modelo · Mucho que mejorar",
-      "category": "pantalla",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "bf0a3d7ad25684ad": {
-      "first_seen": "2026-10-28",
-      "seen_runs": 55,
-      "peak_count": 1,
-      "title": "Elogio · Charge · The Fitbit Edge is the best Fitbit Charge I could ever buy",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "0e9088fdfba92dbd": {
-      "first_seen": "2026-11-12",
-      "seen_runs": 40,
-      "peak_count": 1,
-      "title": "Elogio · Sin modelo · Google Fitbit Edge review: The Fitbit we loved, now in its Google era",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "71eaf2c3cea6bcf2": {
-      "first_seen": "2026-12-03",
-      "seen_runs": 20,
-      "peak_count": 1,
-      "title": "Elogio · Sin modelo · I really wanted to love the Fitbit Edge, but after 2 weeks, here are…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "5483286522831722": {
-      "first_seen": "2026-11-21",
-      "seen_runs": 31,
-      "peak_count": 1,
-      "title": "Elogio · Sin modelo · I knew I'd like the Fitbit Edge",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "32b9be83ae0b9d55": {
-      "first_seen": "2026-11-14",
-      "seen_runs": 38,
-      "peak_count": 1,
-      "title": "Elogio · Sin modelo · Fitbit owners report missing daily vitals, but a fix might not come s…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "0b35d1bf6db51f8f": {
-      "first_seen": "2026-12-22",
-      "seen_runs": 1,
-      "peak_count": 1,
-      "title": "Elogio · Sin modelo · Google Fitbit Edge Review: Lo bueno, lo malo y si vale la pena en vez…",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "eee842cc2c01a3eb": {
-      "first_seen": "2026-11-07",
-      "seen_runs": 45,
-      "peak_count": 1,
-      "title": "Elogio · Sin modelo · Google Fitbit Edge Test",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "c2a35b059c5596a0": {
-      "first_seen": "2026-12-20",
-      "seen_runs": 3,
-      "peak_count": 2,
-      "title": "Elogio · Sin modelo · Google Fitbit Edge Review: The Perfect Smartwatch Alternative?",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "e4fcddfd47e41fd8": {
-      "first_seen": "2026-11-23",
-      "seen_runs": 29,
-      "peak_count": 1,
-      "title": "Elogio · Sin modelo · Is Google Fitbit worth it?",
-      "category": "opinion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "3a65c6455d1aa60d": {
-      "first_seen": "2026-10-21",
-      "seen_runs": 63,
-      "peak_count": 3,
-      "title": "Revisar · Opinión · Inspire 3 · Fitbit Edge Vs. Fitbit Inspire 3: How These Google Fitness Trackers C…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "6663a2d99fe4f000": {
-      "first_seen": "2026-10-21",
-      "seen_runs": 63,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Inspire 3 · Fitbit Edge vs Fitbit Inspire 3 — which fitness tracker wins?",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "1121931797e823dc": {
-      "first_seen": "2026-12-22",
-      "seen_runs": 1,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Inspire 3 · Xiaomi Watch Vs Fitbit Inspire 3",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "b300c6c0280124a1": {
-      "first_seen": "2026-11-27",
-      "seen_runs": 25,
-      "peak_count": 1,
-      "title": "Buena noticia · Pantalla · Fitbit Air · I love the Fitbit Edge, but the display meant I went back to the Fitb…",
-      "category": "pantalla",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "7fba42e12bd0c976": {
-      "first_seen": "2026-12-16",
-      "seen_runs": 7,
-      "peak_count": 1,
-      "title": "Buena noticia · Pantalla · Fitbit Air · Google Fitbit Air takes away a distracting screen, but is far from pe…",
-      "category": "pantalla",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "7c120915b6de2c46": {
-      "first_seen": "2026-11-21",
-      "seen_runs": 31,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Pixel Watch · I tested the Google Pixel Watch 5 vs Fitbit Edge on a 5km walk",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "acbfc9ea0af4fb01": {
-      "first_seen": "2026-11-04",
-      "seen_runs": 48,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Pixel Watch · Fitbit Edge review: Is the newest model better than the Pixel Watch 5?",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "cba9113ef661367d": {
-      "first_seen": "2026-11-22",
-      "seen_runs": 30,
-      "peak_count": 2,
-      "title": "Revisar · Opinión · Pixel Watch · Google Fitbit Edge hands-on: Pixel Watch Lite, take two",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "4ed44c6a152171f5": {
-      "first_seen": "2026-12-21",
-      "seen_runs": 2,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Pixel Watch · Fitbit Edge vs Pixel Watch 5: What is the Difference?",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "f0de54913b647c7a": {
-      "first_seen": "2026-12-13",
-      "seen_runs": 10,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Pixel Watch · Fitness Watch (Pixel Watch 5) vs Fitness Tracker (Fitbit edge) 👇🏼👇 ...",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "414bb8be75ebc196": {
-      "first_seen": "2026-11-19",
-      "seen_runs": 33,
-      "peak_count": 1,
-      "title": "Software / app · Fitbit Air · I wore the Fitbit Air for 150 days; I won't buy the Fitbit Air 2 with…",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "162e56f679d79ed5": {
-      "first_seen": "2026-11-21",
-      "seen_runs": 31,
-      "peak_count": 2,
-      "title": "Software / app · Fitbit Air · I gave up my screenless Fitbit Air for the Fitbit Edge — 7 things I l…",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "0709b951a6fd05be": {
-      "first_seen": "2026-11-20",
-      "seen_runs": 32,
-      "peak_count": 1,
-      "title": "Software / app · Fitbit Air · Google confirms Fitbit Air won’t miss out on this Pixel Watch feature",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "7f85f5d358d1dc62": {
-      "first_seen": "2026-11-24",
-      "seen_runs": 28,
-      "peak_count": 1,
-      "title": "Software / app · Fitbit Air · Fitbit Air update: A full day of wearing both my Apple Watch and Fitb…",
-      "category": "software",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "5da16de46ca11b4d": {
-      "first_seen": "2026-11-30",
-      "seen_runs": 22,
-      "peak_count": 1,
-      "title": "Buena noticia · GPS · Fitbit Air · Fitbit Air review: Great for sleep and recovery, less so for GPS trac…",
-      "category": "gps",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "22327ef9eff24c56": {
-      "first_seen": "2026-12-16",
-      "seen_runs": 8,
-      "peak_count": 3,
-      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge Review: A Charge 6 Upgrade With One Big Omission",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "0fe4809c1dac058e": {
-      "first_seen": "2026-10-27",
-      "seen_runs": 56,
-      "peak_count": 2,
-      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge im Test: Besser als das Charge 6",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "59b635b6f353f1d3": {
-      "first_seen": "2026-11-17",
-      "seen_runs": 35,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Charge 6 · Fitbit Charge 6 im Test: Dieser Fitnesstracker versteckt viel hinter…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "b112e95bd16d55b8": {
-      "first_seen": "2026-12-05",
-      "seen_runs": 18,
-      "peak_count": 2,
-      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge vs. Charge 6: Kaufberatung 2026",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "9e7c9f7c87a23196": {
-      "first_seen": "2026-11-17",
-      "seen_runs": 35,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge vs Charge 6: cosa cambia e quale conviene comprare",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "8b12039f9defc2e6": {
-      "first_seen": "2026-10-12",
-      "seen_runs": 77,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge vs Charge 6 looks like a very easy decision at these prices",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "478c4eb78c4aef24": {
-      "first_seen": "2026-10-12",
-      "seen_runs": 77,
-      "peak_count": 2,
-      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge vs Fitbit Charge 6: Is Google’s Rumored Tracker Worth the…",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "e8f0be578a752c94": {
-      "first_seen": "2026-11-11",
-      "seen_runs": 41,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge vs Fitbit Charge 6 — which Google fitness tracker wins?",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "de3b1ed3fbd2671f": {
-      "first_seen": "2026-12-18",
-      "seen_runs": 5,
-      "peak_count": 1,
-      "title": "Revisar · Opinión · Charge 6 · Google Fitbit Edge vs Charge 6",
-      "category": "opinion",
-      "polarity": "revisar",
-      "last_seen": "2026-12-22"
-    },
-    "7b04408a2bfcf834": {
-      "first_seen": "2026-11-27",
-      "seen_runs": 25,
-      "peak_count": 1,
-      "title": "Buena noticia · Sincronización · Sin modelo · Google Health 5.13 rolling out: Improved food search, more swimming c…",
+      "title": "Revisar · Sincronización · Sin modelo · Google Health app 5.01.1 update",
       "category": "sincronizacion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "6935c24cfedc4acb": {
-      "first_seen": "2026-12-15",
-      "seen_runs": 9,
-      "peak_count": 1,
-      "title": "Buena noticia · Sincronización · Sin modelo · Google Health の回復力スコアが「低」のままになる問題が修正。過去のスコアも更新中",
-      "category": "sincronizacion",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "4e0315685bc74d4f": {
-      "first_seen": "2026-12-16",
-      "seen_runs": 7,
-      "peak_count": 1,
-      "title": "Calidad / hardware · Sin modelo · The Fitbit Recall: Is A \"One Size Fits All\" Approach The Most Effecti…",
-      "category": "calidad",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
-    },
-    "20189713648f81cc": {
-      "first_seen": "2026-12-05",
-      "seen_runs": 18,
-      "peak_count": 1,
-      "title": "Calidad / hardware · Sin modelo · How to set up my new Fitbit watch and do I delete the old Fitbit watc…",
-      "category": "calidad",
-      "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
     },
     "5db4cb9c3ff0325f": {
       "first_seen": "2026-12-18",
-      "seen_runs": 5,
+      "seen_runs": 6,
       "peak_count": 5,
       "title": "Revisar · Sincronización · Sin modelo · Trying to sync Starfit scale to Fitbit 6",
       "category": "sincronizacion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "a149832c968b62ee": {
       "first_seen": "2026-12-20",
-      "seen_runs": 3,
+      "seen_runs": 4,
       "peak_count": 2,
       "title": "Revisar · Sincronización · Sin modelo · Google Health and Health Connect stopped syncing correctly after Nove…",
       "category": "sincronizacion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "efdebd745ec0cf52": {
       "first_seen": "2026-12-12",
-      "seen_runs": 12,
+      "seen_runs": 13,
       "peak_count": 1,
       "title": "Revisar · Sincronización · Sin modelo · Distance accuracy when syncing with Strava",
       "category": "sincronizacion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "2faf6cb51796d782": {
       "first_seen": "2026-12-03",
-      "seen_runs": 20,
+      "seen_runs": 21,
       "peak_count": 1,
       "title": "Revisar · Sincronización · Sin modelo · Application bien conçue, mais des dysfonctionnements inadmissibles !",
       "category": "sincronizacion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "1b56a4d29a4b5be9": {
       "first_seen": "2026-12-03",
-      "seen_runs": 20,
+      "seen_runs": 21,
       "peak_count": 1,
       "title": "Revisar · Sincronización · Sin modelo · Appleヘルスケアへのアクティブエネルギー同期を改善してほしい",
       "category": "sincronizacion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
+    },
+    "32b32b338e10fdf5": {
+      "first_seen": "2026-12-11",
+      "seen_runs": 14,
+      "peak_count": 1,
+      "title": "Opinión · Sense 2 · Fitbit data vanished?",
+      "category": "opinion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "866bf4f1256e1f82": {
+      "first_seen": "2026-12-06",
+      "seen_runs": 18,
+      "peak_count": 1,
+      "title": "Opinión · Sin modelo · Stuck at fitbit migration",
+      "category": "opinion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "8431772deeb07bf6": {
+      "first_seen": "2026-12-13",
+      "seen_runs": 11,
+      "peak_count": 1,
+      "title": "Opinión · Sin modelo · Infinite migration login loop in Health app after ...",
+      "category": "opinion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "a79628fcac14566d": {
+      "first_seen": "2026-12-17",
+      "seen_runs": 7,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Sin modelo · i am trying to up date my fitbit to a google ...",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "54d29486c70e5dbc": {
+      "first_seen": "2026-12-23",
+      "seen_runs": 1,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Sin modelo · How do I link my old data from my Fitbit account",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "273b5fe17e72a86a": {
+      "first_seen": "2026-12-23",
+      "seen_runs": 1,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · Bug in Health app and keeps crashing.",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "c198ef419339aa8b": {
+      "first_seen": "2026-12-22",
+      "seen_runs": 2,
+      "peak_count": 4,
+      "title": "Software / app · Sin modelo · 4 Common Issues With Fitbit Devices",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "e8a5b8c4ec8b1b2e": {
+      "first_seen": "2026-10-28",
+      "seen_runs": 56,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · I thought I'd love the $180 Fitbit Edge. 7 days later, I'm just disap…",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "88edf96d4db2c0a5": {
+      "first_seen": "2026-11-22",
+      "seen_runs": 31,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · I was having issues with Fitbit’s auto workout detection — until I ch…",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "02c2fa79f0b83ed7": {
+      "first_seen": "2026-10-12",
+      "seen_runs": 79,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · The classic Fitbit app is finally dead",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "a739ecaceb4466d5": {
+      "first_seen": "2026-10-12",
+      "seen_runs": 79,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · Google has closed the retired Fitbit app workaround.",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "8c24e0d258fed6fa": {
+      "first_seen": "2026-12-11",
+      "seen_runs": 14,
+      "peak_count": 2,
+      "title": "Software / app · Sin modelo · The original Fitbit app is finally disappearing for its remaining users",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "c5b135511664919d": {
+      "first_seen": "2026-12-21",
+      "seen_runs": 3,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · Fitbit down? Current problems and outages",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "337f85a52f6614ce": {
+      "first_seen": "2026-12-19",
+      "seen_runs": 5,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · My Fitbit's suddenly stopped working a week before Christmas",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "3179caf190f5b988": {
+      "first_seen": "2026-12-12",
+      "seen_runs": 13,
+      "peak_count": 2,
+      "title": "Software / app · Sin modelo · Fitbit Edge : How to Fix If Not Working",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "8bc228621d970f04": {
+      "first_seen": "2026-12-04",
+      "seen_runs": 20,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · Fitbit Edge 2 semana después: ¿han corregido el problema?",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "28ceac3bd7b1dfbb": {
+      "first_seen": "2026-10-15",
+      "seen_runs": 70,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · ⌚ Google presentó la Fitbit Edge, una pulsera inteligente con GPS y b…",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "3199b83f9e1e642f": {
+      "first_seen": "2026-12-09",
+      "seen_runs": 15,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · Oh my goodness! .  Remains inferior!",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "d57419f2d6f49f1b": {
+      "first_seen": "2026-12-03",
+      "seen_runs": 21,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · Keeps getting worse",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "0499bdd811190db3": {
+      "first_seen": "2026-12-03",
+      "seen_runs": 21,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · Passata da 5 stelle a 0 in qualche mese",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "e9de504813ea7936": {
+      "first_seen": "2026-12-15",
+      "seen_runs": 10,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · Dit is niks",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "99383630dac90796": {
+      "first_seen": "2026-12-19",
+      "seen_runs": 5,
+      "peak_count": 1,
+      "title": "Software / app · Sin modelo · 17 year Fitbit user, now researching a new option",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "11f4ad7342de826e": {
+      "first_seen": "2026-12-12",
+      "seen_runs": 13,
+      "peak_count": 2,
+      "title": "Sincronización · Charge 6 · Syncing issue with Charge 6",
+      "category": "sincronizacion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "2fa01125126bfb05": {
+      "first_seen": "2026-12-08",
+      "seen_runs": 16,
+      "peak_count": 1,
+      "title": "Sincronización · Charge 6 · number of steps on Iphone and charge 6 not the ...",
+      "category": "sincronizacion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "b1ee1f0b7970da4b": {
+      "first_seen": "2026-12-15",
+      "seen_runs": 10,
+      "peak_count": 1,
+      "title": "Sincronización · Charge 6 · Fitbit Charge 6 Won't Sync Data? 9 Ways to Fix It",
+      "category": "sincronizacion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "1b531db59ee713df": {
+      "first_seen": "2026-12-05",
+      "seen_runs": 19,
+      "peak_count": 1,
+      "title": "Sincronización · Charge 6 · My Fitbit Charge 6 is getting worse and worse since the switch to Goo…",
+      "category": "sincronizacion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "69120523b630355d": {
+      "first_seen": "2026-12-21",
+      "seen_runs": 3,
+      "peak_count": 1,
+      "title": "Buena noticia · Sincronización · Fitbit Air · Fitbit Air consistently fails to connect/sync",
+      "category": "sincronizacion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "c84961ab94d5a24b": {
+      "first_seen": "2026-11-27",
+      "seen_runs": 26,
+      "peak_count": 3,
+      "title": "Buena noticia · Sincronización · Fitbit Air · Google Health update fixes my biggest Fitbit Air complaint with ‘in-p…",
+      "category": "sincronizacion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "1842f36915e0b786": {
+      "first_seen": "2026-11-02",
+      "seen_runs": 51,
+      "peak_count": 2,
+      "title": "Buena noticia · Sincronización · Fitbit Air · Google Health 5.11 rolling out with Fitbit Air Health Guardian, impro…",
+      "category": "sincronizacion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "95755f36a91bc4ea": {
+      "first_seen": "2026-10-29",
+      "seen_runs": 55,
+      "peak_count": 1,
+      "title": "Buena noticia · Sincronización · Fitbit Air · The Discovery Product Launch event on 1 Oct",
+      "category": "sincronizacion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "08804276219185a5": {
+      "first_seen": "2026-10-23",
+      "seen_runs": 61,
+      "peak_count": 2,
+      "title": "Revisar · Pantalla · Inspire 3 · Inspire 3 screen",
+      "category": "pantalla",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "9a7282c5a30e5ef7": {
+      "first_seen": "2026-12-21",
+      "seen_runs": 3,
+      "peak_count": 1,
+      "title": "Software / app · Inspire 3 · Ongoing synchronization and missing data issues",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "215078888014cfc8": {
+      "first_seen": "2026-12-19",
+      "seen_runs": 5,
+      "peak_count": 1,
+      "title": "Calidad / hardware · Inspire 3 · Inspire 3 not working after swim",
+      "category": "calidad",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "3315fa29f8fbb21d": {
+      "first_seen": "2026-12-15",
+      "seen_runs": 10,
+      "peak_count": 1,
+      "title": "Opinión · Inspire 3 · My inspire 3 won't find my iPhone 16",
+      "category": "opinion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "dfe67277d65d033d": {
+      "first_seen": "2026-12-17",
+      "seen_runs": 7,
+      "peak_count": 1,
+      "title": "Buena noticia · Ritmo cardíaco · Fitbit Air · New workout and accuracy updates for Fitbit Air",
+      "category": "ritmo_cardiaco",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "9a6c03a9e7b3fdcd": {
+      "first_seen": "2026-12-15",
+      "seen_runs": 10,
+      "peak_count": 1,
+      "title": "Sincronización · Fitbit Air · Fitbit air isn't autotracking workouts.",
+      "category": "sincronizacion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "9fe8d5a469c5844f": {
+      "first_seen": "2026-11-16",
+      "seen_runs": 37,
+      "peak_count": 1,
+      "title": "Sincronización · Fitbit Air · Google Fitbit Air syncing issues leave some iPhone users unable to ac…",
+      "category": "sincronizacion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "4b6bb2eb1246098d": {
+      "first_seen": "2026-12-21",
+      "seen_runs": 3,
+      "peak_count": 4,
+      "title": "Sincronización · Fitbit Air · Fitbit Air not syncing – Error 503",
+      "category": "sincronizacion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "82513d72c92d0bd1": {
+      "first_seen": "2026-12-16",
+      "seen_runs": 9,
+      "peak_count": 1,
+      "title": "Sincronización · Fitbit Air · issue between my Google Fitbit Air",
+      "category": "sincronizacion",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "67c97b258e8ed7b1": {
+      "first_seen": "2026-12-13",
+      "seen_runs": 11,
+      "peak_count": 3,
+      "title": "Elogio · Fitbit Air · Fitbit Air's latest update fixes its most frustrating issue, but some…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "0cfaa08a7bbe3bc3": {
+      "first_seen": "2026-11-24",
+      "seen_runs": 29,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · Google finally fixed the one thing that drove Fitbit Air users crazy",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "3faa1e217095139d": {
+      "first_seen": "2026-12-17",
+      "seen_runs": 7,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · The Fitbit Air made me fall in love with screenless wearables in 2026",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "5162c79440295f4a": {
+      "first_seen": "2026-12-23",
+      "seen_runs": 1,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · Google Fitbit Air gets 12 new sports modes and improved tracking",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "46b75c840a3f4214": {
+      "first_seen": "2026-12-18",
+      "seen_runs": 6,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · La actualización de Google Fitbit Air añade 12 nuevos modos de ejerci…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "c1c6ecead77155c5": {
+      "first_seen": "2026-12-05",
+      "seen_runs": 19,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · Google corrige l’oubli qui frustrait les possesseurs du Fitbit Air de…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "b596c03eeeaaca0f": {
+      "first_seen": "2026-12-12",
+      "seen_runs": 12,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · L’ultimo aggiornamento di Fitbit Air risolve il problema più frustran…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "e9916b191509f6da": {
+      "first_seen": "2026-12-20",
+      "seen_runs": 4,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · Your Fitbit Air is about to get much smarter thanks to Google’s next…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "dfa2bd33bb65c06e": {
+      "first_seen": "2026-12-20",
+      "seen_runs": 4,
+      "peak_count": 2,
+      "title": "Elogio · Fitbit Air · Amazon just dropped Google’s Fitbit Air to its lowest price yet – and…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "bcd22ef1e797487c": {
+      "first_seen": "2026-10-13",
+      "seen_runs": 72,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · Google just fixed my biggest design complaint about the Fitbit Air —…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "6a17f299574299ac": {
+      "first_seen": "2026-11-27",
+      "seen_runs": 26,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · I love the Pixel Watch 5, but the Health Guardian update has made the…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "08c62899fafb4eea": {
+      "first_seen": "2026-12-19",
+      "seen_runs": 5,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · Fitbit Air update (2): Again, a full day of wearing both my Apple Wat…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "322a2e317361373e": {
+      "first_seen": "2026-12-22",
+      "seen_runs": 2,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · GOOGLE FITBIT AIR no MENOR PREÇO: Agora VALE a PENA?",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "7ead00bd633b0220": {
+      "first_seen": "2026-12-13",
+      "seen_runs": 11,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · Fitbit Air: Mi experiencia de 3 meses, ¿vale la pena?",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "917debdbe1be72b8": {
+      "first_seen": "2026-12-21",
+      "seen_runs": 3,
+      "peak_count": 1,
+      "title": "Elogio · Fitbit Air · 🔥 ¡Google acaba de hacer una gran mejora para los usuarios del Fitbit…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "40e0b116c898a2e0": {
+      "first_seen": "2026-11-27",
+      "seen_runs": 26,
+      "peak_count": 4,
+      "title": "Batería · Fitbit Air · Fitbit Air's Battery Draining Fast? Check These Settings",
+      "category": "bateria",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "45673f477965df52": {
+      "first_seen": "2026-12-11",
+      "seen_runs": 14,
+      "peak_count": 3,
+      "title": "Batería · Fitbit Air · Fitbit Air battery draining within 5 days",
+      "category": "bateria",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "ca478b56628dd319": {
+      "first_seen": "2026-10-15",
+      "seen_runs": 70,
+      "peak_count": 2,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge Vs Fitbit Air: The Differences Beyond A Screen",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "f1674119efd5d88a": {
+      "first_seen": "2026-11-17",
+      "seen_runs": 36,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · I tested the Garmin Cirqa and Fitbit Air over 9,000 steps",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "2716c23f1aa897ec": {
+      "first_seen": "2026-12-11",
+      "seen_runs": 14,
+      "peak_count": 2,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "2d11a398628c8d09": {
+      "first_seen": "2026-11-02",
+      "seen_runs": 51,
+      "peak_count": 2,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge vs Fitbit Air: I gave both these Google trackers 5 stars,…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "d8d07c9a594e1ff0": {
+      "first_seen": "2026-10-28",
+      "seen_runs": 56,
+      "peak_count": 2,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge vs Fitbit Air: Which health features do you actually get?",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "ec6631ab5d83b5d3": {
+      "first_seen": "2026-12-16",
+      "seen_runs": 8,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review: A Fitness Tracker That Does Less, But Gets…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "e79e05ee9d899963": {
+      "first_seen": "2026-12-15",
+      "seen_runs": 10,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review: 5 Things I Like And 4 Things I Don't",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "24990c458e64ed78": {
+      "first_seen": "2026-12-16",
+      "seen_runs": 8,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air review: 4 reasons to buy, 1 to skip",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "6ffb7d04886252e7": {
+      "first_seen": "2026-12-16",
+      "seen_runs": 8,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review: All about fitness, minus the distractions",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "87bb5f09d0d0872c": {
+      "first_seen": "2026-12-08",
+      "seen_runs": 16,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Air long-term review: We missed the screen less than we thought",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "5847b9a73bc715b7": {
+      "first_seen": "2026-11-30",
+      "seen_runs": 23,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Air review: No screen, notifications or mandatory subscription…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "52396cf580cd5fd9": {
+      "first_seen": "2026-11-30",
+      "seen_runs": 23,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Air Review: Screenless companion for easy health monitoring",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "a61d76cc850e2d08": {
+      "first_seen": "2026-12-16",
+      "seen_runs": 8,
+      "peak_count": 2,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review: Distraction-free health tracking, week-long…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "5d404cbe51b69093": {
+      "first_seen": "2026-11-30",
+      "seen_runs": 23,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air review: Serious health tracking without any distrac…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "a712d28143a098bb": {
+      "first_seen": "2026-12-03",
+      "seen_runs": 21,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air review: The fitness tracker that won me back with i…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "5f84d96961d36791": {
+      "first_seen": "2026-12-04",
+      "seen_runs": 20,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge vs Fitbit Air: comparamos os dois novos wearables do Google",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "5ef2dfb5dddd804f": {
+      "first_seen": "2026-12-11",
+      "seen_runs": 14,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge vs Fitbit Air : quelles différences entre les deux bracel…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "d1d7b59a55044b58": {
+      "first_seen": "2026-10-19",
+      "seen_runs": 66,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air im Test: 100-Euro-Tracker ohne Abo-Zwang",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "72a5fa73d6d8b153": {
+      "first_seen": "2026-12-22",
+      "seen_runs": 2,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air im Test: Minimalistisch, leicht und überraschend pr…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "d38018a9c524fa9c": {
+      "first_seen": "2026-12-05",
+      "seen_runs": 19,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge vs. Fitbit Air: Google hat jetzt zwei günstige Wearables…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "9bfa0796ab61a7ad": {
+      "first_seen": "2026-11-17",
+      "seen_runs": 36,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Edge review: deze 3 problemen maken de goedkopere Fitbi…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "ed3446c7cfde0da6": {
+      "first_seen": "2026-12-05",
+      "seen_runs": 19,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · 【どっちが正解？】Google Fitbit Air vs Edge｜1万円の差を両方使って比較",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "82495ef553491b3b": {
+      "first_seen": "2026-12-21",
+      "seen_runs": 3,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air vs Noise REP: Price, battery, health tracking and m…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "0aa9256e2e9f2756": {
+      "first_seen": "2026-12-22",
+      "seen_runs": 2,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Edge vs Fitbit Air: With or without a screen?",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "80de24ea76618479": {
+      "first_seen": "2026-11-13",
+      "seen_runs": 40,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · I Tested Google’s Fitbit Air for Weeks—and It’s the Rare Fitness Trac…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "d5b769f0bf2de98f": {
+      "first_seen": "2026-10-13",
+      "seen_runs": 72,
+      "peak_count": 2,
+      "title": "Revisar · Opinión · Fitbit Air · Google’s Fitbit Edge ⌚ 📱 1.34\" AMOLED screen 📍 Built-in GPS ❤️ ECG, S…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "0cc7757784b40fbd": {
+      "first_seen": "2026-12-05",
+      "seen_runs": 19,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · dbrand’s Fitbit Air Pulse Band Review: Workout Buddy That’s Only $35",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "8032cf951e1d1862": {
+      "first_seen": "2026-12-20",
+      "seen_runs": 4,
+      "peak_count": 3,
+      "title": "Revisar · Opinión · Fitbit Air · Lo tengo CLARO! 💥️ Google FitBit Edge vs Google FitBit Air COMPARATIV…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "9c40c085dac978b5": {
+      "first_seen": "2026-12-03",
+      "seen_runs": 21,
+      "peak_count": 2,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Air vs Garmin Cirqa: Don't Buy One Until You Watch This!",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "83e04b4c31e40389": {
+      "first_seen": "2026-12-04",
+      "seen_runs": 20,
+      "peak_count": 4,
+      "title": "Revisar · Opinión · Fitbit Air · Comparativo: GOOGLE FITBIT AIR vs GOOGLE FITBIT EDGE",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "3c7dc1b9707a83b3": {
+      "first_seen": "2026-11-14",
+      "seen_runs": 39,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Xiaomi Band 11 vs Fitbit Air: qual você realmente precisa?",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "13aadb731c4f47d2": {
+      "first_seen": "2026-12-13",
+      "seen_runs": 11,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Google Fitbit Air Review – 5 Monate OHNE Display! Die beste Entscheid…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "25356db07327fc64": {
+      "first_seen": "2026-12-22",
+      "seen_runs": 2,
+      "peak_count": 3,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Edge",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "eebc4c2bfb3213c4": {
+      "first_seen": "2026-11-28",
+      "seen_runs": 25,
+      "peak_count": 2,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Air vs Hume Band 2.0: Only One Is Worth Buying",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "67caaf931b2fbeb9": {
+      "first_seen": "2026-12-23",
+      "seen_runs": 1,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Fitbit Air vs Edge: I Tested Both So You Don't Have To",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "13b4ee330baaaf3d": {
+      "first_seen": "2026-12-23",
+      "seen_runs": 1,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Apple Watch Series 12 Vs FitBit Air! (Comparison) (Review)",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "67d941218b35e4cf": {
+      "first_seen": "2026-12-13",
+      "seen_runs": 11,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Yo pensaba que no hacía falta cambiarle la banda al Google Fitbit Air…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "c4b81602758a5d8f": {
+      "first_seen": "2026-12-23",
+      "seen_runs": 1,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Unboxing de mi Fitbit Air🪄 #fitbit #fitbitair",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "214e08e6b79006b9": {
+      "first_seen": "2026-12-12",
+      "seen_runs": 12,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Unboxing de la Banda metálica para Google Fitbit air @fitbitlatam @go…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "c8c9b0456d8967a7": {
+      "first_seen": "2026-11-18",
+      "seen_runs": 35,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Fitbit Air · Pensé que la banda que trae el Google Fitbit Air era suficiente, pero…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "d9085888e9a36abb": {
+      "first_seen": "2026-11-21",
+      "seen_runs": 32,
+      "peak_count": 2,
+      "title": "Pantalla · Sin modelo · You Can Still Use Your Old Fitbit With A Broken Screen — Here's How",
+      "category": "pantalla",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "8007b8a5e8245f6c": {
+      "first_seen": "2026-12-05",
+      "seen_runs": 19,
+      "peak_count": 1,
+      "title": "Pantalla · Sin modelo · My Fitbit dge won't display the temperature in Fahrenheit",
+      "category": "pantalla",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "1d57945c1d81d0b7": {
+      "first_seen": "2026-12-09",
+      "seen_runs": 15,
+      "peak_count": 1,
+      "title": "Pantalla · Sin modelo · Mucho que mejorar",
+      "category": "pantalla",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "bf0a3d7ad25684ad": {
+      "first_seen": "2026-10-28",
+      "seen_runs": 56,
+      "peak_count": 1,
+      "title": "Elogio · Charge · The Fitbit Edge is the best Fitbit Charge I could ever buy",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "0e9088fdfba92dbd": {
+      "first_seen": "2026-11-12",
+      "seen_runs": 41,
+      "peak_count": 1,
+      "title": "Elogio · Sin modelo · Google Fitbit Edge review: The Fitbit we loved, now in its Google era",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "71eaf2c3cea6bcf2": {
+      "first_seen": "2026-12-03",
+      "seen_runs": 21,
+      "peak_count": 1,
+      "title": "Elogio · Sin modelo · I really wanted to love the Fitbit Edge, but after 2 weeks, here are…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "5483286522831722": {
+      "first_seen": "2026-11-21",
+      "seen_runs": 32,
+      "peak_count": 1,
+      "title": "Elogio · Sin modelo · I knew I'd like the Fitbit Edge",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "32b9be83ae0b9d55": {
+      "first_seen": "2026-11-14",
+      "seen_runs": 39,
+      "peak_count": 1,
+      "title": "Elogio · Sin modelo · Fitbit owners report missing daily vitals, but a fix might not come s…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "0b35d1bf6db51f8f": {
+      "first_seen": "2026-12-22",
+      "seen_runs": 2,
+      "peak_count": 1,
+      "title": "Elogio · Sin modelo · Google Fitbit Edge Review: Lo bueno, lo malo y si vale la pena en vez…",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "eee842cc2c01a3eb": {
+      "first_seen": "2026-11-07",
+      "seen_runs": 46,
+      "peak_count": 1,
+      "title": "Elogio · Sin modelo · Google Fitbit Edge Test",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "c2a35b059c5596a0": {
+      "first_seen": "2026-12-20",
+      "seen_runs": 4,
+      "peak_count": 2,
+      "title": "Elogio · Sin modelo · Google Fitbit Edge Review: The Perfect Smartwatch Alternative?",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "e4fcddfd47e41fd8": {
+      "first_seen": "2026-11-23",
+      "seen_runs": 30,
+      "peak_count": 1,
+      "title": "Elogio · Sin modelo · Is Google Fitbit worth it?",
+      "category": "opinion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "3a65c6455d1aa60d": {
+      "first_seen": "2026-10-21",
+      "seen_runs": 64,
+      "peak_count": 3,
+      "title": "Revisar · Opinión · Inspire 3 · Fitbit Edge Vs. Fitbit Inspire 3: How These Google Fitness Trackers C…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "6663a2d99fe4f000": {
+      "first_seen": "2026-10-21",
+      "seen_runs": 64,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Inspire 3 · Fitbit Edge vs Fitbit Inspire 3 — which fitness tracker wins?",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "1121931797e823dc": {
+      "first_seen": "2026-12-22",
+      "seen_runs": 2,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Inspire 3 · Xiaomi Watch Vs Fitbit Inspire 3",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "acbfc9ea0af4fb01": {
+      "first_seen": "2026-11-04",
+      "seen_runs": 49,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Pixel Watch · Fitbit Edge review: Is the newest model better than the Pixel Watch 5?",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "7c120915b6de2c46": {
+      "first_seen": "2026-11-21",
+      "seen_runs": 32,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Pixel Watch · I tested the Google Pixel Watch 5 vs Fitbit Edge on a 5km walk",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "cba9113ef661367d": {
+      "first_seen": "2026-11-22",
+      "seen_runs": 31,
+      "peak_count": 2,
+      "title": "Revisar · Opinión · Pixel Watch · Google Fitbit Edge hands-on: Pixel Watch Lite, take two",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "4ed44c6a152171f5": {
+      "first_seen": "2026-12-21",
+      "seen_runs": 3,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Pixel Watch · Fitbit Edge vs Pixel Watch 5: What is the Difference?",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "b300c6c0280124a1": {
+      "first_seen": "2026-11-27",
+      "seen_runs": 26,
+      "peak_count": 1,
+      "title": "Buena noticia · Pantalla · Fitbit Air · I love the Fitbit Edge, but the display meant I went back to the Fitb…",
+      "category": "pantalla",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "7fba42e12bd0c976": {
+      "first_seen": "2026-12-16",
+      "seen_runs": 8,
+      "peak_count": 1,
+      "title": "Buena noticia · Pantalla · Fitbit Air · Google Fitbit Air takes away a distracting screen, but is far from pe…",
+      "category": "pantalla",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "162e56f679d79ed5": {
+      "first_seen": "2026-11-21",
+      "seen_runs": 32,
+      "peak_count": 2,
+      "title": "Software / app · Fitbit Air · I gave up my screenless Fitbit Air for the Fitbit Edge — 7 things I l…",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "414bb8be75ebc196": {
+      "first_seen": "2026-11-19",
+      "seen_runs": 34,
+      "peak_count": 1,
+      "title": "Software / app · Fitbit Air · I wore the Fitbit Air for 150 days; I won't buy the Fitbit Air 2 with…",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "0709b951a6fd05be": {
+      "first_seen": "2026-11-20",
+      "seen_runs": 33,
+      "peak_count": 1,
+      "title": "Software / app · Fitbit Air · Google confirms Fitbit Air won’t miss out on this Pixel Watch feature",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "7f85f5d358d1dc62": {
+      "first_seen": "2026-11-24",
+      "seen_runs": 29,
+      "peak_count": 1,
+      "title": "Software / app · Fitbit Air · Fitbit Air update: A full day of wearing both my Apple Watch and Fitb…",
+      "category": "software",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "5da16de46ca11b4d": {
+      "first_seen": "2026-11-30",
+      "seen_runs": 23,
+      "peak_count": 1,
+      "title": "Buena noticia · GPS · Fitbit Air · Fitbit Air review: Great for sleep and recovery, less so for GPS trac…",
+      "category": "gps",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "22327ef9eff24c56": {
+      "first_seen": "2026-12-16",
+      "seen_runs": 9,
+      "peak_count": 3,
+      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge Review: Step Up or Sideways Vs Charge 6?",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "0fe4809c1dac058e": {
+      "first_seen": "2026-10-27",
+      "seen_runs": 57,
+      "peak_count": 2,
+      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge im Test: Besser als das Charge 6",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "59b635b6f353f1d3": {
+      "first_seen": "2026-11-17",
+      "seen_runs": 36,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Charge 6 · Fitbit Charge 6 im Test: Dieser Fitnesstracker versteckt viel hinter…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "b112e95bd16d55b8": {
+      "first_seen": "2026-12-05",
+      "seen_runs": 19,
+      "peak_count": 2,
+      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge vs. Charge 6: Kaufberatung 2026",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "9e7c9f7c87a23196": {
+      "first_seen": "2026-11-17",
+      "seen_runs": 36,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge vs Charge 6: cosa cambia e quale conviene comprare",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "478c4eb78c4aef24": {
+      "first_seen": "2026-10-12",
+      "seen_runs": 78,
+      "peak_count": 2,
+      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge vs Fitbit Charge 6: Is Google’s Rumored Tracker Worth the…",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "8b12039f9defc2e6": {
+      "first_seen": "2026-10-12",
+      "seen_runs": 78,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge vs Charge 6 looks like a very easy decision at these prices",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "e8f0be578a752c94": {
+      "first_seen": "2026-11-11",
+      "seen_runs": 42,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Charge 6 · Fitbit Edge vs Fitbit Charge 6 — which Google fitness tracker wins?",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "de3b1ed3fbd2671f": {
+      "first_seen": "2026-12-18",
+      "seen_runs": 6,
+      "peak_count": 1,
+      "title": "Revisar · Opinión · Charge 6 · Google Fitbit Edge vs Charge 6",
+      "category": "opinion",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
+    },
+    "7b04408a2bfcf834": {
+      "first_seen": "2026-11-27",
+      "seen_runs": 26,
+      "peak_count": 1,
+      "title": "Buena noticia · Sincronización · Sin modelo · Google Health 5.13 rolling out: Improved food search, more swimming c…",
+      "category": "sincronizacion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "6935c24cfedc4acb": {
+      "first_seen": "2026-12-15",
+      "seen_runs": 10,
+      "peak_count": 1,
+      "title": "Buena noticia · Sincronización · Sin modelo · Google Health の回復力スコアが「低」のままになる問題が修正。過去のスコアも更新中",
+      "category": "sincronizacion",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
+    },
+    "4e0315685bc74d4f": {
+      "first_seen": "2026-12-16",
+      "seen_runs": 8,
+      "peak_count": 1,
+      "title": "Calidad / hardware · Sin modelo · The Fitbit Recall: Is A \"One Size Fits All\" Approach The Most Effecti…",
+      "category": "calidad",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "20189713648f81cc": {
+      "first_seen": "2026-12-05",
+      "seen_runs": 19,
+      "peak_count": 1,
+      "title": "Calidad / hardware · Sin modelo · How to set up my new Fitbit watch and do I delete the old Fitbit watc…",
+      "category": "calidad",
+      "polarity": "mala",
+      "last_seen": "2026-12-23"
+    },
+    "b856bc66399336d4": {
+      "first_seen": "2026-12-23",
+      "seen_runs": 1,
+      "peak_count": 1,
+      "title": "Revisar · Pantalla · Charge 6 · Fitbit Charge 6 lacks a notification-only screen wake option (unlike…",
+      "category": "pantalla",
+      "polarity": "revisar",
+      "last_seen": "2026-12-23"
     },
     "ecfecc9e42dfd84d": {
       "first_seen": "2026-12-17",
-      "seen_runs": 6,
+      "seen_runs": 7,
       "peak_count": 2,
       "title": "Revisar · Pantalla · Sin modelo · fitbit appears dead, black screen, no sync",
       "category": "pantalla",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "73f710726a534a69": {
       "first_seen": "2026-12-08",
-      "seen_runs": 15,
+      "seen_runs": 16,
       "peak_count": 1,
       "title": "Revisar · Carga · Charge 6 · Charge 6. Blank display. Fitbit logo flashes on every 10 seconds. Vib…",
       "category": "carga",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "671c300cc9fb5b1b": {
       "first_seen": "2026-12-22",
-      "seen_runs": 1,
+      "seen_runs": 2,
       "peak_count": 1,
       "title": "Revisar · Carga · Charge 6 · How can I change my Fitbit Charge 6 without a charger?",
       "category": "carga",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "45517c69dec334b2": {
       "first_seen": "2026-12-20",
-      "seen_runs": 3,
+      "seen_runs": 4,
       "peak_count": 2,
-      "title": "Opinión · Charge 6 · New charge 6 won't connect or restart",
+      "title": "Opinión · Charge 6 · Problem synching google coach and charge 6",
       "category": "opinion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "71b3d2d159c2e1e4": {
       "first_seen": "2026-12-22",
-      "seen_runs": 1,
+      "seen_runs": 2,
       "peak_count": 2,
       "title": "Revisar · Sincronización · Charge 6 · I unpaired my fitbit charge 6 and want to pair it again",
       "category": "sincronizacion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "126070b229c2662f": {
       "first_seen": "2026-12-12",
-      "seen_runs": 12,
+      "seen_runs": 13,
       "peak_count": 1,
       "title": "Revisar · Sincronización · Charge 6 · Brand New Charge 6",
       "category": "sincronizacion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "21ada429f074bd29": {
       "first_seen": "2026-12-08",
-      "seen_runs": 15,
+      "seen_runs": 16,
       "peak_count": 1,
       "title": "Ritmo cardíaco · Charge 6 · Fitbit Charge 6",
       "category": "ritmo_cardiaco",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "6e9ba2d79030546a": {
       "first_seen": "2026-12-05",
-      "seen_runs": 18,
+      "seen_runs": 19,
       "peak_count": 1,
       "title": "Revisar · Correa · Sin modelo · My bracelet stopped connecting to App health.",
       "category": "correa",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "f0f40232d319fcd8": {
       "first_seen": "2026-12-03",
-      "seen_runs": 20,
+      "seen_runs": 21,
       "peak_count": 1,
       "title": "Revisar · Sincronización · Charge 5 · My Fitbit charge 5 stopped syncing to MoveSpring.",
       "category": "sincronizacion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "59a54666cfee2c02": {
       "first_seen": "2026-12-03",
-      "seen_runs": 20,
+      "seen_runs": 21,
       "peak_count": 1,
       "title": "Calidad / hardware · Charge 6 · How do I install a new Fitbit, my charge 6 has broken so have bought…",
       "category": "calidad",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "5eb31164f6716545": {
       "first_seen": "2026-12-20",
-      "seen_runs": 3,
+      "seen_runs": 4,
       "peak_count": 2,
       "title": "Revisar · Sincronización · Fitbit Air · Fitbit Air constantly shows \"not found\" when attempting to sync",
       "category": "sincronizacion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "1c80b3cf53587d29": {
       "first_seen": "2026-12-05",
-      "seen_runs": 18,
+      "seen_runs": 19,
       "peak_count": 1,
       "title": "Revisar · Sincronización · Fitbit Air",
       "category": "sincronizacion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "d27f3172d771a01e": {
       "first_seen": "2026-12-12",
-      "seen_runs": 12,
+      "seen_runs": 13,
       "peak_count": 1,
       "title": "Revisar · Sincronización · Inspire 2 · Fitbit Inspire 2: alarms on the tracker overwrite the alarms in the G…",
       "category": "sincronizacion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "61777d1b9f7e6b7b": {
       "first_seen": "2026-12-12",
-      "seen_runs": 12,
+      "seen_runs": 13,
       "peak_count": 1,
       "title": "Ritmo cardíaco · Fitbit Air · Fitbit Air heart rate BLE (re)connect issues",
       "category": "ritmo_cardiaco",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "0b254dbcac14c72d": {
       "first_seen": "2026-12-05",
-      "seen_runs": 18,
+      "seen_runs": 19,
       "peak_count": 1,
       "title": "Revisar · Software / app · Sin modelo · How do I retrieve the last 4 days of missing data?",
       "category": "software",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "0d0640b64c1813f1": {
       "first_seen": "2026-12-21",
-      "seen_runs": 2,
+      "seen_runs": 3,
       "peak_count": 1,
       "title": "Revisar · Software / app · Sin modelo · Fitbit Edge Firmware Questions",
       "category": "software",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "5353cfbe7bd128e2": {
       "first_seen": "2026-12-08",
-      "seen_runs": 15,
+      "seen_runs": 16,
       "peak_count": 1,
       "title": "Revisar · Batería · Fitbit Air · Fitbit Air battery life is low",
       "category": "bateria",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "fcd8fa5bc46cc81d": {
       "first_seen": "2026-12-16",
-      "seen_runs": 8,
+      "seen_runs": 9,
       "peak_count": 1,
       "title": "Sincronización · Sense 2 · Google's Update Killed My Fitbit Sense 2 — Extremely Disappointed",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "a24caea96f0979eb": {
       "first_seen": "2026-12-15",
-      "seen_runs": 9,
+      "seen_runs": 10,
       "peak_count": 1,
       "title": "Carga · Charge 6 · Charge 6 is not syncing or charging or resetting",
       "category": "carga",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "b638f8b4b1cf005d": {
       "first_seen": "2026-11-13",
-      "seen_runs": 39,
+      "seen_runs": 40,
       "peak_count": 1,
       "title": "Correa · Charge 6 · Fitbit Charge 6 band issue",
       "category": "correa",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "7027c12b235ff289": {
       "first_seen": "2026-12-05",
-      "seen_runs": 18,
+      "seen_runs": 19,
       "peak_count": 1,
       "title": "Revisar · GPS · Charge 6 · Cannot find the GPS data from Fitbit charge 6",
       "category": "gps",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "12ee593959b78830": {
       "first_seen": "2026-12-11",
-      "seen_runs": 13,
+      "seen_runs": 14,
       "peak_count": 1,
       "title": "Revisar · Ritmo cardíaco · Sin modelo · different parts of the Fitbit app show different 'resting heart rate'…",
       "category": "ritmo_cardiaco",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "2faa27823e132bf4": {
       "first_seen": "2026-11-20",
-      "seen_runs": 32,
+      "seen_runs": 33,
       "peak_count": 1,
       "title": "Sincronización · Inspire 3 · Fitbit Inspire 3 sync issues, Android system requirements",
       "category": "sincronizacion",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "9bdbc2bcb0b6b975": {
       "first_seen": "2026-12-05",
-      "seen_runs": 18,
+      "seen_runs": 19,
       "peak_count": 1,
       "title": "Revisar · Ritmo cardíaco · Fitbit Air · Fitbit Air vs. Charge 6: per-minute SpO2 doesn’t agree between devices",
       "category": "ritmo_cardiaco",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "61fa112f35387749": {
       "first_seen": "2026-12-05",
-      "seen_runs": 18,
+      "seen_runs": 19,
       "peak_count": 1,
       "title": "Revisar · Batería · Versa 4 · Fitbit versa 4 losing function and battery life after each update",
       "category": "bateria",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "4f6b095dbebe30d0": {
       "first_seen": "2026-12-12",
-      "seen_runs": 12,
+      "seen_runs": 13,
       "peak_count": 1,
       "title": "GPS · Sin modelo · GPS Issues on Run/Walk activities",
       "category": "gps",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "31e579dafba902d9": {
       "first_seen": "2026-12-15",
-      "seen_runs": 9,
+      "seen_runs": 10,
       "peak_count": 1,
       "title": "Revisar · Sincronización · Charge 2 · My Fitbit Charge 2 is working fine…calories are not being captured on…",
       "category": "sincronizacion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "42da3f4700ac01d8": {
       "first_seen": "2026-12-22",
-      "seen_runs": 1,
+      "seen_runs": 2,
       "peak_count": 1,
       "title": "Buena noticia · Correa · Sin modelo · The best Fitbit: Band-style fitness trackers and Google smartwatches",
       "category": "correa",
       "polarity": "buena",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "750959f38718e27f": {
       "first_seen": "2026-12-08",
-      "seen_runs": 15,
+      "seen_runs": 16,
       "peak_count": 1,
       "title": "Buena noticia · Correa · Sin modelo · Comparativo: GOOGLE FITBIT EDGE vs HUAWEI BAND 11 PRO",
       "category": "correa",
       "polarity": "buena",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "ea0c1e87f042fb00": {
       "first_seen": "2026-12-20",
-      "seen_runs": 3,
+      "seen_runs": 4,
       "peak_count": 2,
       "title": "Buena noticia · Correa · Sin modelo · Google Fitbit Edge Review",
       "category": "correa",
       "polarity": "buena",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "b49c297401be1268": {
       "first_seen": "2026-11-29",
-      "seen_runs": 23,
+      "seen_runs": 24,
       "peak_count": 1,
       "title": "Revisar · Opinión · Charge 5 · Fitbit Edge vs Charge 5 specs comparison",
       "category": "opinion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "613338df81f3f31d": {
       "first_seen": "2026-11-21",
-      "seen_runs": 31,
+      "seen_runs": 32,
       "peak_count": 2,
-      "title": "Revisar · Opinión · Sense 2 · FitBit Edge Vs FitBit Sense 2! (Comparison) (Review)",
+      "title": "Revisar · Opinión · Sense 2 · Fitbit Edge vs Sense 2 specs comparison",
       "category": "opinion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "f58993517855deca": {
       "first_seen": "2026-12-13",
-      "seen_runs": 10,
+      "seen_runs": 11,
       "peak_count": 1,
       "title": "Revisar · Opinión · Versa 4 · Fitbit Edge vs Versa 4 specs comparison",
       "category": "opinion",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "4168703eef7303a4": {
       "first_seen": "2026-10-30",
-      "seen_runs": 53,
+      "seen_runs": 54,
       "peak_count": 1,
       "title": "Software / app · Charge 6 · How to Fix Fitbit Charge 6 Not Tracking Activity",
       "category": "software",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "e35465de195a6554": {
       "first_seen": "2026-12-11",
-      "seen_runs": 13,
+      "seen_runs": 14,
       "peak_count": 1,
       "title": "Calidad / hardware · Versa 4 · How to Fix a Fitbit Versa 4 That Won’t Turn On",
       "category": "calidad",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "8f8d3be764828a98": {
       "first_seen": "2026-12-03",
-      "seen_runs": 20,
+      "seen_runs": 21,
       "peak_count": 1,
       "title": "Buena noticia · Ritmo cardíaco · Sin modelo · GOOGLE FITBIT EDGE Unboxing Review",
       "category": "ritmo_cardiaco",
       "polarity": "buena",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "b367febf964b063f": {
       "first_seen": "2026-12-17",
-      "seen_runs": 6,
+      "seen_runs": 7,
       "peak_count": 1,
       "title": "Buena noticia · Correa · Fitbit Air · Pulseira Google FITBIT AIR, vale a pena comprar ou e só hype? Opinião…",
       "category": "correa",
       "polarity": "buena",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "a1dcbb770e67a10f": {
       "first_seen": "2026-12-16",
-      "seen_runs": 7,
+      "seen_runs": 8,
       "peak_count": 1,
       "title": "Buena noticia · Correa · Fitbit Air · Das ist genial! Oberarm-Band fürs Fitbit Air",
       "category": "correa",
       "polarity": "buena",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "8cd0e580607915e4": {
       "first_seen": "2026-10-27",
-      "seen_runs": 56,
+      "seen_runs": 57,
       "peak_count": 1,
       "title": "Buena noticia · Batería · Sin modelo · Google Fitbit Edge",
       "category": "bateria",
       "polarity": "buena",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "664a6e67b6ab4921": {
       "first_seen": "2026-12-16",
-      "seen_runs": 7,
+      "seen_runs": 8,
       "peak_count": 1,
       "title": "Buena noticia · Pantalla · Sin modelo · Fitbit Edge: Black Screen? Screen Won't Turn On? Fixed!",
       "category": "pantalla",
       "polarity": "buena",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "3dbebc3b14be8725": {
       "first_seen": "2026-12-16",
-      "seen_runs": 7,
+      "seen_runs": 8,
       "peak_count": 1,
       "title": "Buena noticia · Software / app · Sin modelo · Fitbit Edge: Screen is Frozen, Unresponsive or Stuck? Fixed!",
       "category": "software",
       "polarity": "buena",
-      "last_seen": "2026-12-22"
-    },
-    "01511e17117a7b1b": {
-      "first_seen": "2026-12-16",
-      "seen_runs": 7,
-      "peak_count": 1,
-      "title": "Buena noticia · Software / app · Fitbit Air · Fitbit Air: Frozen or Not Reading Stats Correctly? Fixed",
-      "category": "software",
-      "polarity": "buena",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "20cf235a3887cd84": {
       "first_seen": "2026-12-16",
-      "seen_runs": 7,
+      "seen_runs": 8,
       "peak_count": 1,
       "title": "Revisar · Carga · Sin modelo · Fitbit Edge : How to Fix Not Charging",
       "category": "carga",
       "polarity": "revisar",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
+    },
+    "01511e17117a7b1b": {
+      "first_seen": "2026-12-16",
+      "seen_runs": 8,
+      "peak_count": 1,
+      "title": "Buena noticia · Software / app · Fitbit Air · Fitbit Air: Frozen or Not Reading Stats Correctly? Fixed",
+      "category": "software",
+      "polarity": "buena",
+      "last_seen": "2026-12-23"
     },
     "5be6a171300d2b7a": {
       "first_seen": "2026-12-21",
-      "seen_runs": 2,
+      "seen_runs": 3,
       "peak_count": 1,
       "title": "Software / app · Aria 2 · I wish Fitbit never sold",
       "category": "software",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "e602628e580825d6": {
       "first_seen": "2026-12-03",
-      "seen_runs": 20,
+      "seen_runs": 21,
       "peak_count": 1,
       "title": "Pantalla · Fitbit Air · Decepcionante",
       "category": "pantalla",
       "polarity": "mala",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     }
   }
 }
